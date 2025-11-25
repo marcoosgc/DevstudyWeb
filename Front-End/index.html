@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevStudy - Master the Future</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Outfit:wght@700;900&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+
+    <!-- Three.js CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+    <!-- 3D Background Canvas -->
+    <canvas id="bg-canvas" style="position: fixed; top: 0; left: 0; z-index: -1;"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">DEVSTUDY</a>
+            <div class="hamburger">
+                <span>&#9776;</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="pages/study.html">Study</a></li>
+                <li><a href="pages/tests.html">Tests</a></li>
+                <li><a href="pages/community.html">Community</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="section flex-center" style="min-height: 100vh; text-align: center;">
+        <div class="container">
+            <h1 class="fade-in" style="font-size: 4rem; margin-bottom: 20px; line-height: 1.1;">
+                Master <span class="logo">Modern Tech</span><br>
+                With Interactive Learning
+            </h1>
+            <p class="fade-in delay-100" style="font-size: 1.2rem; color: #ccc; margin-bottom: 40px; max-width: 600px; margin-left: auto; margin-right: auto;">
+                Dive into API REST, JS DOM, Java OOP, and AWS Scalability with our dynamic 3D-enhanced platform.
+            </p>
+            <div class="fade-in delay-200">
+                <a href="pages/tests.html" class="btn btn-primary">Start Quiz</a>
+                <a href="pages/study.html" class="btn btn-outline" style="margin-left: 20px;">Explore Topics</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Scripts -->
+    <script src="assets/js/app.js"></script>
+    <script src="assets/js/scene.js"></script>
+</body>
+</html>

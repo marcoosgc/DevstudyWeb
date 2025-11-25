@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Topics - DevStudy</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
+    <link rel="stylesheet" href="../assets/css/animations.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="../index.html" class="logo">DEVSTUDY</a>
+            <div class="hamburger"><span>&#9776;</span></div>
+            <ul class="nav-links">
+                <li><a href="study.html" class="active">Study</a></li>
+                <li><a href="tests.html">Tests</a></li>
+                <li><a href="community.html">Community</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="section">
+        <div class="container">
+            <h1 class="fade-in" style="margin-bottom: 40px; text-align: center;">Study Materials</h1>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+
+                <!-- API REST -->
+                <div class="card glass fade-in delay-100">
+                    <h3>API REST</h3>
+                    <p>Representational State Transfer (REST) is an architectural style for designing networked
+                        applications. It relies on a stateless, client-server, cacheable communications protocol -- and
+                        in virtually all cases, the HTTP protocol is used.</p>
+                    <ul style="margin-top: 15px; list-style: disc; padding-left: 20px; color: #ccc;">
+                        <li><strong>GET</strong>: Retrieve resources.</li>
+                        <li><strong>POST</strong>: Create resources.</li>
+                        <li><strong>PUT</strong>: Update resources.</li>
+                        <li><strong>DELETE</strong>: Remove resources.</li>
+                    </ul>
+                </div>
+
+                <!-- JS DOM & BOM -->
+                <div class="card glass fade-in delay-200">
+                    <h3>JS DOM & BOM</h3>
+                    <p><strong>DOM (Document Object Model)</strong>: Represents the page so that programs can change the
+                        document structure, style, and content. The DOM represents the document as nodes and objects.
+                    </p>
+                    <p style="margin-top: 10px;"><strong>BOM (Browser Object Model)</strong>: Allows JavaScript to talk
+                        to the browser. It consists of objects like <code>window</code>, <code>navigator</code>,
+                        <code>screen</code>, <code>location</code>, and <code>history</code>.</p>
+                </div>
+
+                <!-- Java OOP -->
+                <div class="card glass fade-in delay-300">
+                    <h3>Java OOP</h3>
+                    <p>Object-Oriented Programming is a paradigm based on the concept of "objects", which can contain
+                        data and code. Key pillars:</p>
+                    <ul style="margin-top: 15px; list-style: disc; padding-left: 20px; color: #ccc;">
+                        <li><strong>Encapsulation</strong>: Bundling data and methods.</li>
+                        <li><strong>Inheritance</strong>: Mechanism where one class acquires properties of another.</li>
+                        <li><strong>Polymorphism</strong>: Ability of a variable, function or object to take on multiple
+                            forms.</li>
+                        <li><strong>Abstraction</strong>: Hiding complex implementation details.</li>
+                    </ul>
+                </div>
+
+                <!-- AWS Scalability -->
+                <div class="card glass fade-in delay-100">
+                    <h3>AWS Scalability</h3>
+                    <p>Scalability is the ability of a system to handle increased load. In AWS, this is achieved
+                        through:</p>
+                    <ul style="margin-top: 15px; list-style: disc; padding-left: 20px; color: #ccc;">
+                        <li><strong>Vertical Scaling (Scale Up)</strong>: Increasing the specifications of an individual
+                            resource (e.g., upgrading EC2 instance type).</li>
+                        <li><strong>Horizontal Scaling (Scale Out)</strong>: Adding more resources to handle the load
+                            (e.g., Auto Scaling Groups).</li>
+                        <li><strong>Elastic Load Balancing</strong>: Distributing incoming traffic across multiple
+                            targets.</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <script src="../assets/js/app.js"></script>
+</body>
+
+</html>

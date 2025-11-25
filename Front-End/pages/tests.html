@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Take a Test - DevStudy</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
+    <link rel="stylesheet" href="../assets/css/animations.css">
+    <style>
+        .quiz-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .option-btn {
+            display: block;
+            width: 100%;
+            text-align: left;
+            margin-bottom: 10px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 15px;
+            border-radius: 8px;
+            color: white;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .option-btn:hover {
+            background: rgba(0, 242, 255, 0.1);
+            border-color: var(--primary-color);
+        }
+
+        .option-btn.correct {
+            background: rgba(0, 255, 0, 0.2);
+            border-color: #00ff00;
+        }
+
+        .option-btn.wrong {
+            background: rgba(255, 0, 0, 0.2);
+            border-color: #ff0000;
+        }
+
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="../index.html" class="logo">DEVSTUDY</a>
+            <div class="hamburger"><span>&#9776;</span></div>
+            <ul class="nav-links">
+                <li><a href="study.html">Study</a></li>
+                <li><a href="tests.html" class="active">Tests</a></li>
+                <li><a href="community.html">Community</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="section">
+        <div class="container quiz-container">
+
+            <!-- Topic Selection -->
+            <div id="topic-selection" class="fade-in">
+                <h1 style="text-align: center; margin-bottom: 40px;">Select a Topic</h1>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px;">
+                    <button class="card glass btn-topic" data-topic="api-rest"
+                        style="text-align: center; cursor: pointer;">
+                        <h3>API REST</h3>
+                        <p>Test your knowledge on HTTP methods and status codes.</p>
+                    </button>
+                    <button class="card glass btn-topic" data-topic="js-dom"
+                        style="text-align: center; cursor: pointer;">
+                        <h3>JS DOM & BOM</h3>
+                        <p>Browser interaction and document manipulation.</p>
+                    </button>
+                    <button class="card glass btn-topic" data-topic="java-oop"
+                        style="text-align: center; cursor: pointer;">
+                        <h3>Java OOP</h3>
+                        <p>Classes, Objects, Inheritance, and Polymorphism.</p>
+                    </button>
+                    <button class="card glass btn-topic" data-topic="aws" style="text-align: center; cursor: pointer;">
+                        <h3>AWS Scalability</h3>
+                        <p>Cloud infrastructure and scaling strategies.</p>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Quiz Interface -->
+            <div id="quiz-interface" class="hidden fade-in">
+                <div style="display: flex; justify-content: space-between; margin-bottom: 20px;">
+                    <h2 id="quiz-topic-title">Topic Name</h2>
+                    <span id="score-display">Score: 0</span>
+                </div>
+                <div class="card glass">
+                    <h3 id="question-text" style="margin-bottom: 20px; font-size: 1.3rem;">Question goes here?</h3>
+                    <div id="options-container">
+                        <!-- Options injected by JS -->
+                    </div>
+                </div>
+                <button id="next-btn" class="btn btn-primary hidden" style="margin-top: 20px; float: right;">Next
+                    Question</button>
+            </div>
+
+            <!-- Results -->
+            <div id="quiz-results" class="hidden fade-in" style="text-align: center;">
+                <h2>Quiz Completed!</h2>
+                <p style="font-size: 1.5rem; margin: 20px 0;">Your Score: <span id="final-score"
+                        style="color: var(--primary-color);">0</span></p>
+                <button onclick="location.reload()" class="btn btn-outline">Try Another Topic</button>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="../assets/js/app.js"></script>
+    <script src="../assets/js/quiz.js"></script>
+</body>
+
+</html>

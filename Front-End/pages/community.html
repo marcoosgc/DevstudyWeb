@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Projects - DevStudy</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
+    <link rel="stylesheet" href="../assets/css/animations.css">
+    <style>
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            perspective: 1000px;
+        }
+
+        .project-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 16px;
+            overflow: hidden;
+            transition: transform 0.1s;
+            transform-style: preserve-3d;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .project-image {
+            height: 200px;
+            background: linear-gradient(45deg, #222, #333);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #555;
+            font-size: 3rem;
+        }
+
+        .project-content {
+            padding: 20px;
+            transform: translateZ(20px);
+            /* Pop out effect */
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="../index.html" class="logo">DEVSTUDY</a>
+            <div class="hamburger"><span>&#9776;</span></div>
+            <ul class="nav-links">
+                <li><a href="study.html">Study</a></li>
+                <li><a href="tests.html">Tests</a></li>
+                <li><a href="community.html" class="active">Community</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="section">
+        <div class="container">
+            <h1 class="fade-in" style="margin-bottom: 20px; text-align: center;">Community Projects</h1>
+            <p class="fade-in delay-100" style="text-align: center; color: #ccc; margin-bottom: 50px;">
+                Explore what our students have built. Hover over cards to see the 3D effect.
+            </p>
+
+            <div class="project-grid">
+                <!-- Project 1 -->
+                <div class="project-card fade-in delay-100" data-tilt>
+                    <div class="project-image">🚀</div>
+                    <div class="project-content">
+                        <h3>Space Explorer</h3>
+                        <p>A 3D solar system visualization using Three.js and WebGL.</p>
+                        <a href="#" class="btn btn-outline"
+                            style="margin-top: 15px; font-size: 0.8rem; padding: 8px 20px;">View Project</a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card fade-in delay-200" data-tilt>
+                    <div class="project-image">🛒</div>
+                    <div class="project-content">
+                        <h3>E-Commerce API</h3>
+                        <p>Full RESTful API built with Node.js and Express, handling payments and inventory.</p>
+                        <a href="#" class="btn btn-outline"
+                            style="margin-top: 15px; font-size: 0.8rem; padding: 8px 20px;">View Project</a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card fade-in delay-300" data-tilt>
+                    <div class="project-image">🤖</div>
+                    <div class="project-content">
+                        <h3>AI Chatbot</h3>
+                        <p>Interactive chatbot using WebSocket for real-time communication.</p>
+                        <a href="#" class="btn btn-outline"
+                            style="margin-top: 15px; font-size: 0.8rem; padding: 8px 20px;">View Project</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="../assets/js/app.js"></script>
+</body>
+
+</html>
